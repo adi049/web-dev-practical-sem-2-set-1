@@ -1,0 +1,30 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1,
+h2 {
+  margin-bottom: 12px;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  border: 1px solid #d1d5db;
+  padding: 12px;
+  border-radius: 6px;
+  background: #e96a6a;
+}
+
+.card p {
+  margin: 4px 0;
+}
